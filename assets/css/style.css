@@ -82,13 +82,14 @@ h2 { font-size: clamp(28px, 3vw, 44px); }
 .hero--architecture { background: linear-gradient(90deg, rgba(16,22,40,.45) 0%, rgba(16,22,40,.18) 55%, rgba(0,0,0,0) 100%), url("../images/architecture_designers/architectbanner.png") center/cover no-repeat; }
 .hero--architecture h1 { font-size: clamp(32px, 3.6vw, 54px); font-weight: 600; line-height: 1.18; margin-bottom: 18px; }
 .hero--architecture p { font-family: "Urbane", "Segoe UI Light", "Segoe UI", sans-serif; font-weight: 300; font-size: clamp(16px, 1.3vw, 19px); line-height: 1.4; color: rgba(255,255,255,.92); margin-bottom: 32px; }
-.hero--datacenters { background: linear-gradient(90deg, rgba(16,22,40,.45) 0%, rgba(16,22,40,.18) 55%, rgba(0,0,0,0) 100%), url("../images/datacenters/datacenter_banner.png") center/cover no-repeat; }
-.hero--education { background: linear-gradient(90deg, rgba(16,22,40,.45) 0%, rgba(16,22,40,.18) 55%, rgba(0,0,0,0) 100%), url("../images/education/banner_education.png") center/cover no-repeat; }
-.hero--healthcare { background: linear-gradient(90deg, rgba(16,22,40,.45) 0%, rgba(16,22,40,.18) 55%, rgba(0,0,0,0) 100%), url("../images/healthcare/medical_banner.png") center/cover no-repeat; }
+.hero--datacenters { background: linear-gradient(90deg, rgba(16,22,40,.45) 0%, rgba(16,22,40,.18) 55%, rgba(0,0,0,0) 100%), url("../images/datacenters/datacenters_banner.png") center/cover no-repeat; }
+.hero--education { background: linear-gradient(90deg, rgba(16,22,40,.45) 0%, rgba(16,22,40,.18) 55%, rgba(0,0,0,0) 100%), url("../images/education/education_banner.png") center/cover no-repeat; }
+.hero--healthcare { background: linear-gradient(90deg, rgba(16,22,40,.45) 0%, rgba(16,22,40,.18) 55%, rgba(0,0,0,0) 100%), url("../images/healthcare/healthcare_banner.png") center/cover no-repeat; }
 .hero--infrastructure { background: linear-gradient(90deg, rgba(16,22,40,.45) 0%, rgba(16,22,40,.18) 55%, rgba(0,0,0,0) 100%), url("../images/infrastructure/infrastructure_banner.png") center top/cover no-repeat; }
 .hero--municipal { background: linear-gradient(90deg, rgba(16,22,40,.45) 0%, rgba(16,22,40,.18) 55%, rgba(0,0,0,0) 100%), url("../images/municipal/municipal_banner.png") center/cover no-repeat; }
 .hero--generalcontractors { background: linear-gradient(90deg, rgba(16,22,40,.45) 0%, rgba(16,22,40,.18) 55%, rgba(0,0,0,0) 100%), url("../images/generalcontractors/generalcontractor_banner.png") center/cover no-repeat; }
 .hero--developersowners { background: linear-gradient(90deg, rgba(16,22,40,.45) 0%, rgba(16,22,40,.18) 55%, rgba(0,0,0,0) 100%), url("../images/developersowners/developerownerbanner.png") center/cover no-repeat; }
+.hero--propertymanagers { background: linear-gradient(90deg, rgba(16,22,40,.45) 0%, rgba(16,22,40,.18) 55%, rgba(0,0,0,0) 100%), url("../images/propertymanagers/property_managers_banner.png") center/cover no-repeat; }
 
 /* Challenges */
 .challenges { background: var(--primary); color: #fff; padding: 90px 0; }
