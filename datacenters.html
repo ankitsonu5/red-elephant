@@ -15,13 +15,46 @@
     <!-- Header -->
     <header class="header" id="header">
         <div class="header__inner">
-            <a href="index.html" class="header__logo"><img src="assets/images/red_elephant_logo.png" alt="Red Elephant"></a>
-            <button class="header__toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+            <a href="index.html" class="header__logo"><img src="assets/images/red_elephant_logo.png"
+                    alt="Red Elephant"></a>
+            <button class="header__toggle" id="menuToggle" aria-label="Toggle menu"
+                aria-expanded="false"><span></span><span></span><span></span></button>
             <nav class="nav" id="nav">
-                <a href="#who-we-serve">Who we serve</a>
-                <a href="#what-we-do">What we do</a>
+                <div class="nav__dropdown">
+                    <a href="#what-we-do" class="nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">What we do</a>
+                    <div class="nav__dropdown-menu">
+                        <a href="multifamily.html">Multifamily</a>
+                        <a href="healthcare.html">Healthcare</a>
+                        <a href="municipal.html">Municipal</a>
+                        <a href="infrastructure.html">Infrastructure</a>
+                        <a href="education.html">Education</a>
+                        <a href="datacenters.html">Data Center &amp; IT</a>
+                    </div>
+                </div>
+                <div class="nav__dropdown">
+                    <a href="#who-we-serve" class="nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">Who we serve</a>
+                    <div class="nav__dropdown-menu">
+                        <a href="generalcontractors.html">General<br>Contractors</a>
+                        <a href="architecture.html">Architects &amp;<br>Designers</a>
+                        <a href="propertymanagers.html">Property<br>Managers</a>
+                        <a href="developersowners.html">Developers &amp;<br>Owners</a>
+                    </div>
+                </div>
+                <div class="nav__dropdown">
+                    <a href="index.html#what-we-offer" class="nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">What we offer</a>
+                    <div class="nav__dropdown-menu">
+                        <a href="index.html#what-we-offer">All Services</a>
+                    </div>
+                </div>
                 <a href="#our-work">Our work</a>
-                <a href="#about">About Us</a>
+                <div class="nav__dropdown">
+                    <a href="#about" class="nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">About</a>
+                    <div class="nav__dropdown-menu">
+                        <a href="#about">About Us</a>
+                        <a href="#">Our Credentials</a>
+                        <a href="#">Blog</a>
+                    </div>
+                </div>
                 <a href="#contact" class="btn btn--primary btn--sm">Contact us</a>
             </nav>
         </div>
@@ -64,9 +97,9 @@
         <!-- Services -->
         <section class="services" id="what-we-do">
             <div class="container">
-                <div class="split-head split-head--services">
+                <div class="split-head split-head--services split-head--services-right">
                     <span class="eyebrow eyebrow--red">OUR DATA CENTER<br>SIGNAGE SERVICES</span>
-                    <h2>We Carry Your Specifications From<br>the Site Entrance to the Rack.</h2>
+                    <h2>We Carry Your<br>Specifications From the<br>Site Entrance to the Rack.</h2>
                 </div>
 
                 <div class="services__list">
@@ -121,49 +154,31 @@
             <div class="why__img"><img src="assets/images/datacenters/why_red_elephant.png" alt="Data center facility signage"></div>
             <div class="why__content">
                 <span class="eyebrow">WHY RED ELEPHANT</span>
-                <h2>We Control the Signage<br>Details. You Control<br>the Facility.</h2>
+                <h2>We Control the<br>Signage Details.<br>You Control<br>the Facility.</h2>
                 <ul class="why__list">
                     <li>
                         <img src="assets/images/multifamily/why_red_elephant/01_why_identification.png" alt="" class="why__icon">
-                        <div>
-                            <strong>Your Naming System Comes First</strong>
-                            <p>We work from approved facility identifiers and naming conventions before preparing signage for production.</p>
-                        </div>
+                        <strong>Your Naming System Comes First</strong>
                     </li>
                     <li>
                         <img src="assets/images/multifamily/why_red_elephant/02_why_security.png" alt="" class="why__icon">
-                        <div>
-                            <strong>Access Agreed Before Arrival</strong>
-                            <p>We coordinate security, escort and site-access requirements with your team ahead of installation.</p>
-                        </div>
+                        <strong>Access Agreed Before Arrival</strong>
                     </li>
                     <li>
                         <img src="assets/images/multifamily/why_red_elephant/03_why_coordinates.png" alt="" class="why__icon">
-                        <div>
-                            <strong>Installation Within Your Windows</strong>
-                            <p>We schedule signage work with facilities and operations teams around agreed access windows and site conditions.</p>
-                        </div>
+                        <strong>Installation Within Your Windows</strong>
                     </li>
                     <li>
                         <img src="assets/images/multifamily/why_red_elephant/04_why_request.png" alt="" class="why__icon">
-                        <div>
-                            <strong>Changes Require Written Approval</strong>
-                            <p>We document requested changes and obtain written sign-off before altering approved signage in the field.</p>
-                        </div>
+                        <strong>Changes Require Written Approval</strong>
                     </li>
                     <li>
                         <img src="assets/images/multifamily/why_red_elephant/05_why_confidential.png" alt="" class="why__icon">
-                        <div>
-                            <strong>Facility Information Handled in Confidence</strong>
-                            <p>We agree confidentiality requirements, including NDAs where required, before handling sensitive facility documentation.</p>
-                        </div>
+                        <strong>Facility Information Handled in Confidence</strong>
                     </li>
                     <li>
                         <img src="assets/images/multifamily/why_red_elephant/06_why_list.png" alt="" class="why__icon">
-                        <div>
-                            <strong>Verification Before Closeout</strong>
-                            <p>We check installed signage against the approved scope, resolve punch-list items and record final sign-off.</p>
-                        </div>
+                        <strong>Verification Before Closeout</strong>
                     </li>
                 </ul>
             </div>
@@ -255,7 +270,7 @@
         <section class="contact" id="contact">
             <div class="container">
                 <h2>Bring Us the Standard.<br>Let’s Define the Signage Scope.</h2>
-                <p class="contact__sub">Tell us whether you’re fitting out a facility, updating identification or rolling out standards across sites. We’ll<br>discuss the signage requirements, installation windows and documentation needed to move forward.</p>
+                <p class="contact__sub">Tell us whether you’re fitting out a facility, updating identification or rolling out standards across sites.<br>We’ll discuss the signage requirements, installation windows and documentation needed to move forward.</p>
                 <form id="callbackForm" novalidate>
                     <div class="field">
                         <input type="text" id="fieldName" name="name" placeholder=" " required>

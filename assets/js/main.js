@@ -7,8 +7,19 @@ document.addEventListener('DOMContentLoaded', () => {
         toggle.classList.toggle('open', open);
         toggle.setAttribute('aria-expanded', open);
     });
-    nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    nav.querySelectorAll('.nav__dropdown-trigger').forEach(trigger => {
+        trigger.addEventListener('click', e => {
+            if (window.innerWidth <= 860) {
+                e.preventDefault();
+                const parent = trigger.closest('.nav__dropdown');
+                const open = parent.classList.toggle('is-open');
+                trigger.setAttribute('aria-expanded', open);
+            }
+        });
+    });
+    nav.querySelectorAll('a:not(.nav__dropdown-trigger)').forEach(a => a.addEventListener('click', () => {
         nav.classList.remove('open'); toggle.classList.remove('open');
+        nav.querySelectorAll('.nav__dropdown.is-open').forEach(d => d.classList.remove('is-open'));
     }));
 
     // Home hero background slideshow
@@ -269,6 +280,16 @@ document.addEventListener('DOMContentLoaded', () => {
             });
             reviewCards.forEach((card, idx) => {
                 card.classList.toggle('is-active', idx === activeIdx);
+            });
+
+            // Keep stacked cards 1..5 and left heading locked with the last card as the section exits upward
+            const lastCard = reviewCards[reviewCards.length - 1];
+            const lastStickyTop = parseFloat(getComputedStyle(lastCard).top) || 0;
+            const pushUp = window.innerWidth > 1100 ? Math.min(0, lastCard.getBoundingClientRect().top - lastStickyTop) : 0;
+            const reviewLeft = document.querySelector('.review__left');
+            if (reviewLeft) reviewLeft.style.transform = pushUp < 0 ? `translateY(${pushUp.toFixed(1)}px)` : '';
+            reviewCards.slice(0, -1).forEach(card => {
+                card.style.transform = pushUp < 0 ? `translateY(${pushUp.toFixed(1)}px)` : '';
             });
         };
         const onReviewScroll = () => {

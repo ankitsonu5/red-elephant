@@ -15,13 +15,46 @@
     <!-- Header -->
     <header class="header" id="header">
         <div class="header__inner">
-            <a href="index.html" class="header__logo"><img src="assets/images/red_elephant_logo.png" alt="Red Elephant"></a>
-            <button class="header__toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+            <a href="index.html" class="header__logo"><img src="assets/images/red_elephant_logo.png"
+                    alt="Red Elephant"></a>
+            <button class="header__toggle" id="menuToggle" aria-label="Toggle menu"
+                aria-expanded="false"><span></span><span></span><span></span></button>
             <nav class="nav" id="nav">
-                <a href="#who-we-serve">Who we serve</a>
-                <a href="#what-we-do">What we do</a>
+                <div class="nav__dropdown">
+                    <a href="#what-we-do" class="nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">What we do</a>
+                    <div class="nav__dropdown-menu">
+                        <a href="multifamily.html">Multifamily</a>
+                        <a href="healthcare.html">Healthcare</a>
+                        <a href="municipal.html">Municipal</a>
+                        <a href="infrastructure.html">Infrastructure</a>
+                        <a href="education.html">Education</a>
+                        <a href="datacenters.html">Data Center &amp; IT</a>
+                    </div>
+                </div>
+                <div class="nav__dropdown">
+                    <a href="#who-we-serve" class="nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">Who we serve</a>
+                    <div class="nav__dropdown-menu">
+                        <a href="generalcontractors.html">General<br>Contractors</a>
+                        <a href="architecture.html">Architects &amp;<br>Designers</a>
+                        <a href="propertymanagers.html">Property<br>Managers</a>
+                        <a href="developersowners.html">Developers &amp;<br>Owners</a>
+                    </div>
+                </div>
+                <div class="nav__dropdown">
+                    <a href="index.html#what-we-offer" class="nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">What we offer</a>
+                    <div class="nav__dropdown-menu">
+                        <a href="index.html#what-we-offer">All Services</a>
+                    </div>
+                </div>
                 <a href="#our-work">Our work</a>
-                <a href="#about">About Us</a>
+                <div class="nav__dropdown">
+                    <a href="#about" class="nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">About</a>
+                    <div class="nav__dropdown-menu">
+                        <a href="#about">About Us</a>
+                        <a href="#">Our Credentials</a>
+                        <a href="#">Blog</a>
+                    </div>
+                </div>
                 <a href="#contact" class="btn btn--primary btn--sm">Contact us</a>
             </nav>
         </div>
@@ -66,7 +99,7 @@
             <div class="container">
                 <div class="split-head split-head--services split-head--services-right">
                     <span class="eyebrow eyebrow--red">OUR EDUCATION<br>SIGNAGE SERVICES</span>
-                    <h2>We Put Names to Buildings.<br>And Order to the Journey.</h2>
+                    <h2>We Put Names<br>to Buildings. And<br>Order to the Journey.</h2>
                 </div>
 
                 <div class="services__list">
@@ -121,49 +154,31 @@
             <div class="why__img"><img src="assets/images/education/why_red_elephant.png" alt="Campus signage project"></div>
             <div class="why__content">
                 <span class="eyebrow">WHY RED ELEPHANT</span>
-                <h2>We Work to Your Sign<br>Standards. And Your<br>Academic Calendar.</h2>
+                <h2 class="why__title--2 why__title--2-sm">We Work to Your Sign Standards.<br>And Your Academic Calendar.</h2>
                 <ul class="why__list">
                     <li>
                         <img src="assets/images/education/why_redelephant_icons/icon1%20.svg" alt="" class="why__icon why__icon--white">
-                        <div>
-                            <strong>Identity Before Templates</strong>
-                            <p>We begin with your institution’s brand guidelines and design standards, so the signage belongs to your campus.</p>
-                        </div>
+                        <strong>Identity Before Templates</strong>
                     </li>
                     <li>
                         <img src="assets/images/education/why_redelephant_icons/review.svg" alt="" class="why__icon why__icon--white">
-                        <div>
-                            <strong>Requirements Checked Building by Building</strong>
-                            <p>We review applicable accessibility and code requirements against each facility’s use and classification.</p>
-                        </div>
+                        <strong>Requirements Checked Building by Building</strong>
                     </li>
                     <li>
                         <img src="assets/images/education/why_redelephant_icons/metal.svg" alt="" class="why__icon why__icon--white">
-                        <div>
-                            <strong>Materials for Daily Campus Use</strong>
-                            <p>We specify materials and finishes for the location and level of use, from outdoor approaches to busy corridors.</p>
-                        </div>
+                        <strong>Materials for Daily Campus Use</strong>
                     </li>
                     <li>
                         <img src="assets/images/education/why_redelephant_icons/tools.svg" alt="" class="why__icon why__icon--white">
-                        <div>
-                            <strong>Installation Around Campus Activity</strong>
-                            <p>We coordinate installation windows with your team to limit disruption to classes, events and occupied spaces.</p>
-                        </div>
+                        <strong>Installation Around Campus Activity</strong>
                     </li>
                     <li>
                         <img src="assets/images/multifamily/why_red_elephant/05_why_confidential.png" alt="" class="why__icon">
-                        <div>
-                            <strong>Specifications That Carry Forward</strong>
-                            <p>We maintain agreed sign details across buildings and sites, giving future additions a consistent starting point.</p>
-                        </div>
+                        <strong>Specifications That Carry Forward</strong>
                     </li>
                     <li>
                         <img src="assets/images/education/why_redelephant_icons/task.svg" alt="" class="why__icon why__icon--white">
-                        <div>
-                            <strong>Completion Recorded, Not Assumed</strong>
-                            <p>We resolve the signage punch list and document final sign-off before the project is closed.</p>
-                        </div>
+                        <strong>Completion Recorded, Not Assumed</strong>
                     </li>
                 </ul>
             </div>
@@ -176,7 +191,7 @@
                     <span class="eyebrow eyebrow--red">FEATURED WORK</span>
                     <div>
                         <h2>Our Signage at Work<br>in Learning Spaces.</h2>
-                        <p>From high-rise residential towers to federal courthouses to hyperscale data centers — this is what we've built.</p>
+                        <p>From high-rise residential towers to federal courthouses to hyperscale data centers, this is what we've built.</p>
                     </div>
                 </div>
                 <div class="work__grid">

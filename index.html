@@ -22,11 +22,44 @@
             <button class="header__toggle" id="menuToggle" aria-label="Toggle menu"
                 aria-expanded="false"><span></span><span></span><span></span></button>
             <nav class="nav" id="nav">
-                <a href="#what-we-do">What we do</a>
-                <a href="#who-we-serve">Who we serve</a>
-                <a href="#what-we-offer">What we offer</a>
+                <div class="nav__dropdown">
+                    <a href="#what-we-do" class="nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">What
+                        we do</a>
+                    <div class="nav__dropdown-menu">
+                        <a href="multifamily.html">Multifamily</a>
+                        <a href="healthcare.html">Healthcare</a>
+                        <a href="municipal.html">Municipal</a>
+                        <a href="infrastructure.html">Infrastructure</a>
+                        <a href="education.html">Education</a>
+                        <a href="datacenters.html">Data Center &amp; IT</a>
+                    </div>
+                </div>
+                <div class="nav__dropdown">
+                    <a href="#who-we-serve" class="nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">Who
+                        we serve</a>
+                    <div class="nav__dropdown-menu">
+                        <a href="generalcontractors.html">General<br>Contractors</a>
+                        <a href="architecture.html">Architects &amp;<br>Designers</a>
+                        <a href="propertymanagers.html">Property<br>Managers</a>
+                        <a href="developersowners.html">Developers &amp;<br>Owners</a>
+                    </div>
+                </div>
+                <div class="nav__dropdown">
+                    <a href="#what-we-offer" class="nav__dropdown-trigger" aria-haspopup="true"
+                        aria-expanded="false">What we offer</a>
+                    <div class="nav__dropdown-menu">
+                        <a href="#what-we-offer">All Services</a>
+                    </div>
+                </div>
                 <a href="#our-work">Our work</a>
-                <a href="#about">About Us</a>
+                <div class="nav__dropdown">
+                    <a href="#about" class="nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">About</a>
+                    <div class="nav__dropdown-menu">
+                        <a href="#about">About Us</a>
+                        <a href="#">Our Credentials</a>
+                        <a href="#">Blog</a>
+                    </div>
+                </div>
                 <a href="#contact" class="btn btn--primary btn--sm">Contact us</a>
             </nav>
         </div>
@@ -38,14 +71,18 @@
             <div class="hero__slides" aria-hidden="true">
                 <div class="hero__slide is-active" style="background-image: url('assets/images/home-hero.jpeg');"></div>
                 <div class="hero__slide" style="background-image: url('assets/images/multifamily/hero.png');"></div>
-                <div class="hero__slide" style="background-image: url('assets/images/architecture_designers/architectbanner.png');"></div>
+                <div class="hero__slide"
+                    style="background-image: url('assets/images/architecture_designers/architectbanner.png');"></div>
             </div>
             <div class="container hero__content">
                 <h1>Custom Architectural Signage,<br>Built to Elevate Experiences.</h1>
-                <p>Red Elephant pairs craftsmanship and customization<br>with turnkey architectural signage services, from<br>design through installation.</p>
+                <p>Red Elephant pairs craftsmanship and customization<br>with turnkey architectural signage services,
+                    from<br>design through installation.</p>
                 <div class="hero__actions">
-                    <a href="#contact" class="btn btn--primary">Talk to Us <img src="assets/images/arrow_one.png" alt="" class="btn__arrow"></a>
-                    <a href="#our-work" class="btn btn--outline">View Our Work <img src="assets/images/arrow_one.png" alt="" class="btn__arrow"></a>
+                    <a href="#contact" class="btn btn--primary">Talk to Us <img src="assets/images/arrow_one.png" alt=""
+                            class="btn__arrow"></a>
+                    <a href="#our-work" class="btn btn--outline">View Our Work <img src="assets/images/arrow_one.png"
+                            alt="" class="btn__arrow"></a>
                 </div>
             </div>
         </section>
@@ -56,8 +93,8 @@
                 <div class="trust__top">
                     <div class="trust__text">
                         <h2>Built on Trusted <br> Partnerships.</h2>
-                        <p>For nearly two decades, clients have come back to Red Elephant for architectural signage
-                            that’s expertly managed, carefully built, and delivered without surprises.</p>
+                        <p>For nearly two decades, clients have come back to<br>Red Elephant for architectural signage
+                            that’s<br>expertly managed, carefully built, and delivered<br>without surprises.</p>
                     </div>
                     <div class="trust__stats">
                         <div><strong data-count="18" data-suffix="+">18+</strong><span>Years earning<br>customer
@@ -157,9 +194,9 @@
                     <span class="eyebrow">WHO WE SERVE</span>
                     <div>
                         <h2>Architectural Expertise.<br>A Collaborative Approach.</h2>
-                        <p>Tight schedules, ADA mandates, zero-tolerance environments, six <br>industries, and we know
-                            what
-                            each one demands before you say a word.</p>
+                        <p>We work alongside stakeholders to bring every signage vision to life.<br> From initial
+                            planning to final installation, we make the process seamless,<br> coordinated, and built
+                            around your needs.</p>
                     </div>
                 </div>
                 <div class="who-serve__grid">
@@ -229,7 +266,7 @@
             <div class="container what__grid">
                 <div class="what__text">
                     <span class="eyebrow eyebrow--red">WHAT WE OFFER</span>
-                    <h2>Turnkey Signage Services. Concept to Completion, In-House.</h2>
+                    <h2>Turnkey Signage<br>Services.<br>Concept to<br>Completion,<br>In-House.</h2>
                     <p>Design, fabrication, compliance, permitting, installation, every step in-house, under one
                         contract, with one team accountable for all of it.</p>
                     <a href="#" class="btn btn--primary btn--sm btn--normal">Explore Our Capabilities <span
@@ -240,25 +277,29 @@
                         <div class="what__head">
                             <h3>Design Consulting</h3><img src="assets/images/icon-design.png" alt="">
                         </div>
-                        <p>We translate your brand, your architect's intent, and your compliance requirements into a signage program that's ready to build. No interpretation gaps. No material surprises.</p>
+                        <p>We translate your brand, your architect's intent, and your compliance requirements into a
+                            signage program that's ready to build. No interpretation gaps. No material surprises.</p>
                     </article>
                     <article class="what__item">
                         <div class="what__head">
                             <h3>Project Management</h3><img src="assets/images/icon-pm.png" alt="">
                         </div>
-                        <p>One dedicated PM. One point of contact for scheduling, permitting, coordination, and progress updates from kickoff to punch list, so nothing falls between the cracks.</p>
+                        <p>One dedicated PM. One point of contact for scheduling, permitting, coordination, and progress
+                            updates from kickoff to punch list, so nothing falls between the cracks.</p>
                     </article>
                     <article class="what__item">
                         <div class="what__head">
                             <h3>Manufacturing</h3><img src="assets/images/icon-manufacturing.png" alt="">
                         </div>
-                        <p>We fabricate in-house. That means tighter quality control, faster lead times, and the ability to adapt when site conditions change without waiting on a third party.</p>
+                        <p>We fabricate in-house. That means tighter quality control, faster lead times, and the ability
+                            to adapt when site conditions change without waiting on a third party.</p>
                     </article>
                     <article class="what__item">
                         <div class="what__head">
                             <h3>Installation</h3><img src="assets/images/icon-installation.png" alt="">
                         </div>
-                        <p>Our installation crews are trained, insured, and briefed on your site. They show up on schedule, work to spec, and leave the site clean.</p>
+                        <p>Our installation crews are trained, insured, and briefed on your site. They show up on
+                            schedule, work to spec, and leave the site clean.</p>
                     </article>
                 </div>
             </div>
@@ -305,7 +346,8 @@
                         </div>
                     </div>
                     <div class="work__card">
-                        <img src="assets/images/home-work-5.jpeg" alt="Medical City Spine Hospital signage" class="work__img--left">
+                        <img src="assets/images/home-work-5.jpeg" alt="Medical City Spine Hospital signage"
+                            class="work__img--left">
                         <div class="work__overlay">
                             <span class="work__tag">HEALTHCARE &amp; EDUCATION</span>
                             <h3 class="work__title">MEDICAL CITY<br>HEART HOSPITAL</h3>
@@ -373,17 +415,17 @@
                 <div class="why-home__cards">
                     <div class="why-card"><span>1</span>
                         <div><strong>Crafted</strong>
-                            <p>Artisan-grade signage.<br>Produced in our own facility.</p>
+                            <p>Artisan-Grade<br>Signage. Produced In<br>Our Own Facility.</p>
                         </div>
                     </div>
                     <div class="why-card"><span>2</span>
                         <div><strong>Savvy</strong>
-                            <p>Permits, compliance, wayfinding.<br>We've navigated it all.</p>
+                            <p>Permits, Compliance,<br>Wayfinding. We've<br>Navigated It All.</p>
                         </div>
                     </div>
                     <div class="why-card"><span>3</span>
                         <div><strong>Dependable</strong>
-                            <p>Responsive, reliable, and on<br>the record for every deadline.</p>
+                            <p>Responsive, Reliable,<br>and On the Record<br>for Every Deadline.</p>
                         </div>
                     </div>
                 </div>
@@ -420,9 +462,9 @@
         <!-- Contact -->
         <section class="contact" id="contact">
             <div class="container">
-                <h2>Tell Us What You’re Building. We’ll Talk Signage.</h2>
+                <h2>Tell Us What You’re Building.<br>We’ll Talk Signage.</h2>
                 <p class="contact__sub">New development, property rebrand or portfolio rollout—share the location, scope
-                    and target dates. We’ll help define the<br>signage work and plan the next steps.</p>
+                    and target dates.<br>We’ll help define the signage work and plan the next steps.</p>
                 <form id="callbackForm" novalidate>
                     <div class="field">
                         <input type="text" id="fieldName" name="name" placeholder=" " required>

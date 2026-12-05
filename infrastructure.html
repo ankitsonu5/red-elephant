@@ -15,13 +15,46 @@
     <!-- Header -->
     <header class="header" id="header">
         <div class="header__inner">
-            <a href="index.html" class="header__logo"><img src="assets/images/red_elephant_logo.png" alt="Red Elephant"></a>
-            <button class="header__toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+            <a href="index.html" class="header__logo"><img src="assets/images/red_elephant_logo.png"
+                    alt="Red Elephant"></a>
+            <button class="header__toggle" id="menuToggle" aria-label="Toggle menu"
+                aria-expanded="false"><span></span><span></span><span></span></button>
             <nav class="nav" id="nav">
-                <a href="#who-we-serve">Who we serve</a>
-                <a href="#what-we-do">What we do</a>
+                <div class="nav__dropdown">
+                    <a href="#what-we-do" class="nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">What we do</a>
+                    <div class="nav__dropdown-menu">
+                        <a href="multifamily.html">Multifamily</a>
+                        <a href="healthcare.html">Healthcare</a>
+                        <a href="municipal.html">Municipal</a>
+                        <a href="infrastructure.html">Infrastructure</a>
+                        <a href="education.html">Education</a>
+                        <a href="datacenters.html">Data Center &amp; IT</a>
+                    </div>
+                </div>
+                <div class="nav__dropdown">
+                    <a href="#who-we-serve" class="nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">Who we serve</a>
+                    <div class="nav__dropdown-menu">
+                        <a href="generalcontractors.html">General<br>Contractors</a>
+                        <a href="architecture.html">Architects &amp;<br>Designers</a>
+                        <a href="propertymanagers.html">Property<br>Managers</a>
+                        <a href="developersowners.html">Developers &amp;<br>Owners</a>
+                    </div>
+                </div>
+                <div class="nav__dropdown">
+                    <a href="index.html#what-we-offer" class="nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">What we offer</a>
+                    <div class="nav__dropdown-menu">
+                        <a href="index.html#what-we-offer">All Services</a>
+                    </div>
+                </div>
                 <a href="#our-work">Our work</a>
-                <a href="#about">About Us</a>
+                <div class="nav__dropdown">
+                    <a href="#about" class="nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">About</a>
+                    <div class="nav__dropdown-menu">
+                        <a href="#about">About Us</a>
+                        <a href="#">Our Credentials</a>
+                        <a href="#">Blog</a>
+                    </div>
+                </div>
                 <a href="#contact" class="btn btn--primary btn--sm">Contact us</a>
             </nav>
         </div>
@@ -66,7 +99,7 @@
             <div class="container">
                 <div class="split-head split-head--services split-head--services-right">
                     <span class="eyebrow eyebrow--red">OUR INFRASTRUCTURE<br>SIGNAGE SERVICES</span>
-                    <h2>Six Facility Types. One<br>Coordinated Signage Scope.</h2>
+                    <h2>Six Facility Types.<br>One Coordinated<br>Signage Scope.</h2>
                 </div>
 
                 <div class="services__list">
@@ -121,49 +154,31 @@
             <div class="why__img"><img src="assets/images/infrastructure/why_red_elephant.png" alt="Infrastructure facility signage"></div>
             <div class="why__content">
                 <span class="eyebrow">WHY RED ELEPHANT</span>
-                <h2 class="why__title--4">We Manage the<br>Signage. Your<br>Specialists Set the<br>Operating Requirements.</h2>
+                <h2 class="why__title--4">We Manage Your Signage.<br>You Set the Operating<br>Requirements.</h2>
                 <ul class="why__list">
                     <li>
                         <img src="assets/images/infrastructure/infrastructure_icons/approved.svg" alt="" class="why__icon why__icon--white">
-                        <div>
-                            <strong>Approved Plans Set the Scope</strong>
-                            <p>We work from your facility’s naming conventions, site plans and approved sign requirements.</p>
-                        </div>
+                        <strong>Approved Plans Set the Scope</strong>
                     </li>
                     <li>
                         <img src="assets/images/infrastructure/infrastructure_icons/bricks.svg" alt="" class="why__icon why__icon--white">
-                        <div>
-                            <strong>Exposure Informs Material Selection</strong>
-                            <p>We coordinate substrates, finishes and hardware against specified site conditions, including coastal or industrial exposure where applicable.</p>
-                        </div>
+                        <strong>Exposure Informs Material Selection</strong>
                     </li>
                     <li>
                         <img src="assets/images/infrastructure/infrastructure_icons/search.svg" alt="" class="why__icon why__icon--white">
-                        <div>
-                            <strong>Reviews Happen Before Fabrication</strong>
-                            <p>We coordinate applicable accessibility, code and facility-specific signage requirements with your project team before production.</p>
-                        </div>
+                        <strong>Reviews Happen Before Fabrication</strong>
                     </li>
                     <li>
                         <img src="assets/images/infrastructure/infrastructure_icons/access-control.svg" alt="" class="why__icon why__icon--white">
-                        <div>
-                            <strong>Access Is Agreed in Advance</strong>
-                            <p>We plan installation access, escort arrangements and work windows with facility representatives.</p>
-                        </div>
+                        <strong>Access Is Agreed in Advance</strong>
                     </li>
                     <li>
                         <img src="assets/images/infrastructure/infrastructure_icons/paper.svg" alt="" class="why__icon why__icon--white">
-                        <div>
-                            <strong>Changes Stay Documented</strong>
-                            <p>We track signage revisions and obtain approval before changing agreed wording, specifications or locations.</p>
-                        </div>
+                        <strong>Changes Stay Documented</strong>
                     </li>
                     <li>
                         <img src="assets/images/infrastructure/infrastructure_icons/check-circle.svg" alt="" class="why__icon why__icon--white">
-                        <div>
-                            <strong>Completion Is Checked Against Scope</strong>
-                            <p>We verify installed signage, resolve punch-list items and document final sign-off.</p>
-                        </div>
+                        <strong>Completion Is Checked Against Scope</strong>
                     </li>
                 </ul>
             </div>
@@ -176,7 +191,7 @@
                     <span class="eyebrow eyebrow--red">FEATURED WORK</span>
                     <div>
                         <h2>Look Closely at the Work<br>Behind the Signs.</h2>
-                        <p>From high-rise residential towers to federal courthouses to hyperscale data centers — this is what we've built.</p>
+                        <p>From high-rise residential towers to federal courthouses to hyperscale data centers, this is what we've built.</p>
                     </div>
                 </div>
                 <div class="work__grid">

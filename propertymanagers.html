@@ -22,10 +22,41 @@
             <button class="header__toggle" id="menuToggle" aria-label="Toggle menu"
                 aria-expanded="false"><span></span><span></span><span></span></button>
             <nav class="nav" id="nav">
-                <a href="#who-we-serve">Who we serve</a>
-                <a href="#what-we-do">What we do</a>
+                <div class="nav__dropdown">
+                    <a href="#what-we-do" class="nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">What we do</a>
+                    <div class="nav__dropdown-menu">
+                        <a href="multifamily.html">Multifamily</a>
+                        <a href="healthcare.html">Healthcare</a>
+                        <a href="municipal.html">Municipal</a>
+                        <a href="infrastructure.html">Infrastructure</a>
+                        <a href="education.html">Education</a>
+                        <a href="datacenters.html">Data Center &amp; IT</a>
+                    </div>
+                </div>
+                <div class="nav__dropdown">
+                    <a href="#who-we-serve" class="nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">Who we serve</a>
+                    <div class="nav__dropdown-menu">
+                        <a href="generalcontractors.html">General<br>Contractors</a>
+                        <a href="architecture.html">Architects &amp;<br>Designers</a>
+                        <a href="propertymanagers.html">Property<br>Managers</a>
+                        <a href="developersowners.html">Developers &amp;<br>Owners</a>
+                    </div>
+                </div>
+                <div class="nav__dropdown">
+                    <a href="index.html#what-we-offer" class="nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">What we offer</a>
+                    <div class="nav__dropdown-menu">
+                        <a href="index.html#what-we-offer">All Services</a>
+                    </div>
+                </div>
                 <a href="#our-work">Our work</a>
-                <a href="#about">About Us</a>
+                <div class="nav__dropdown">
+                    <a href="#about" class="nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">About</a>
+                    <div class="nav__dropdown-menu">
+                        <a href="#about">About Us</a>
+                        <a href="#">Our Credentials</a>
+                        <a href="#">Blog</a>
+                    </div>
+                </div>
                 <a href="#contact" class="btn btn--primary btn--sm">Contact us</a>
             </nav>
         </div>
@@ -35,7 +66,7 @@
         <!-- Hero -->
         <section class="hero hero--multifamily hero--propertymanagers" id="who-we-serve">
             <div class="container hero__content">
-                <h1>Properties Change.<br>We Keep the Signs from Falling Behind.</h1>
+                <h1>Properties Change.<br>Your Signs Should Too.</h1>
                 <p>A renamed space, a new property identity or a portfolio-wide update, we<br>bring the signage into
                     line. Red Elephant coordinates design, fabrication<br>and installation with your team, so changes
                     fit the property and the<br>people using it.</p>

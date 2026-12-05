@@ -14,13 +14,46 @@
     <!-- Header -->
     <header class="header" id="header">
         <div class="header__inner">
-            <a href="index.html" class="header__logo"><img src="assets/images/red_elephant_logo.png" alt="Red Elephant"></a>
-            <button class="header__toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+            <a href="index.html" class="header__logo"><img src="assets/images/red_elephant_logo.png"
+                    alt="Red Elephant"></a>
+            <button class="header__toggle" id="menuToggle" aria-label="Toggle menu"
+                aria-expanded="false"><span></span><span></span><span></span></button>
             <nav class="nav" id="nav">
-                <a href="#who-we-serve">Who we serve</a>
-                <a href="#what-we-do">What we do</a>
+                <div class="nav__dropdown">
+                    <a href="#what-we-do" class="nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">What we do</a>
+                    <div class="nav__dropdown-menu">
+                        <a href="multifamily.html">Multifamily</a>
+                        <a href="healthcare.html">Healthcare</a>
+                        <a href="municipal.html">Municipal</a>
+                        <a href="infrastructure.html">Infrastructure</a>
+                        <a href="education.html">Education</a>
+                        <a href="datacenters.html">Data Center &amp; IT</a>
+                    </div>
+                </div>
+                <div class="nav__dropdown">
+                    <a href="#who-we-serve" class="nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">Who we serve</a>
+                    <div class="nav__dropdown-menu">
+                        <a href="generalcontractors.html">General<br>Contractors</a>
+                        <a href="architecture.html">Architects &amp;<br>Designers</a>
+                        <a href="propertymanagers.html">Property<br>Managers</a>
+                        <a href="developersowners.html">Developers &amp;<br>Owners</a>
+                    </div>
+                </div>
+                <div class="nav__dropdown">
+                    <a href="index.html#what-we-offer" class="nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">What we offer</a>
+                    <div class="nav__dropdown-menu">
+                        <a href="index.html#what-we-offer">All Services</a>
+                    </div>
+                </div>
                 <a href="#our-work">Our work</a>
-                <a href="#about">About Us</a>
+                <div class="nav__dropdown">
+                    <a href="#about" class="nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">About</a>
+                    <div class="nav__dropdown-menu">
+                        <a href="#about">About Us</a>
+                        <a href="#">Our Credentials</a>
+                        <a href="#">Blog</a>
+                    </div>
+                </div>
                 <a href="#contact" class="btn btn--primary btn--sm">Contact us</a>
             </nav>
         </div>
@@ -30,8 +63,8 @@
         <!-- Hero -->
         <section class="hero hero--multifamily" id="who-we-serve">
             <div class="container hero__content">
-                <h1>Give Your Property a Name <br> People Notice. And Directions <br> They Can Follow.</h1>
-                <p>We bring your community's signage under one roof—from<br>entrance monuments and leasing graphics to amenity signs<br>and unit numbers. One turnkey partner for design,<br>fabrication and installation.</p>
+                <h1>Give Your Property<br>a Name People Notice.<br>And Directions to Follow.</h1>
+                <p>We bring your community's signage together,<br>from entrance monuments and leasing graphics to<br>amenity signs and unit numbers. One partner for<br>design, fabrication and installation.</p>
                 <div class="hero__actions">
                     <a href="#contact" class="btn btn--primary">Talk to Us About Your Project <img src="assets/images/arrow_one.png" alt="" class="btn__arrow"></a>
                     <a href="#our-work" class="btn btn--outline">View Our Work <img src="assets/images/arrow_one.png" alt="" class="btn__arrow"></a>
@@ -44,14 +77,14 @@
             <div class="container challenges__grid">
                 <div class="challenges__text">
                     <span class="eyebrow">CHALLENGES WE SOLVE</span>
-                    <h2>Don’t let signage become the<br>unfinished part of your property.</h2>
+                    <h2>Don’t Let Signage Become the<br>Unfinished Part of Your Property.</h2>
                     <ul class="challenges__list">
-                        <li><span>01</span><p>An entrance sign that doesn’t reflect the property behind it.</p></li>
-                        <li><span>02</span><p>Residents can find the community. But not their building.</p></li>
-                        <li><span>03</span><p>Accessibility issues discovered when you’re ready to open.</p></li>
-                        <li><span>04</span><p>Multiple sign vendors. Your team left to coordinate them.</p></li>
-                        <li><span>05</span><p>The leasing office opens before its signage arrives.</p></li>
-                        <li><span>06</span><p>The same property brand looks different at every location.</p></li>
+                        <li><span>01</span><p>An Entrance Sign That Doesn’t Reflect the Property Behind It.</p></li>
+                        <li><span>02</span><p>Residents Can Find the Community, But Not Their Building.</p></li>
+                        <li><span>03</span><p>Accessibility Issues Discovered When You’re Ready to Open.</p></li>
+                        <li><span>04</span><p>Multiple Sign Vendors. Your Team Left to Coordinate Them.</p></li>
+                        <li><span>05</span><p>The Leasing Office Opens Before its Signage Arrives.</p></li>
+                        <li><span>06</span><p>The Same Property Brand Looks Different at Every Location.</p></li>
                     </ul>
                 </div>
                 <div class="challenges__img">
@@ -63,9 +96,9 @@
         <!-- Services -->
         <section class="services" id="what-we-do">
             <div class="container">
-                <div class="split-head split-head--services">
+                <div class="split-head split-head--services split-head--services-right">
                     <span class="eyebrow eyebrow--red">OUR MULTI-FAMILY<br>SIGNAGE SERVICES</span>
-                    <h2>Every sign has a job.<br>We make them work together.</h2>
+                    <h2>Every Sign Has<br>a Job. We Make<br>Them Work Together.</h2>
                 </div>
 
                 <div class="services__list">
@@ -108,7 +141,7 @@
                         <img src="assets/images/multifamily/service-portfolio.png" alt="Portfolio rollout programs">
                         <div class="service__info">
                             <h3>Portfolio Signage Programs</h3>
-                            <p>Consistent specifications, materials and finishes across your communities—from the first property to the next acquisition.</p>
+                            <p>Consistent specifications, materials and finishes across your communities, from the first property to the next acquisition.</p>
                         </div>
                     </article>
                 </div>
@@ -120,7 +153,7 @@
             <div class="why__img"><img src="assets/images/multifamily/why-broadway.png" alt="Multifamily residential property signage"></div>
             <div class="why__content">
                 <span class="eyebrow">WHY RED ELEPHANT</span>
-                <h2>What working with<br>us looks like</h2>
+                <h2>What Working With<br>Us Looks Like</h2>
                 <ul class="why__list">
                     <li>
                         <img src="assets/images/multifamily/why_red_elephant/01_why_identification.png" alt="" class="why__icon">
@@ -153,7 +186,7 @@
                     <span class="eyebrow eyebrow--red">OUR WORK</span>
                     <div>
                         <h2>The Work Speaks First.</h2>
-                        <p>From high-rise residential towers to federal courthouses to hyperscale data centers — this is what we've built.</p>
+                        <p>From high-rise residential towers to federal courthouses to hyperscale data centers, this is what we've built.</p>
                     </div>
                 </div>
                 <div class="work__grid">
@@ -217,9 +250,9 @@
         <!-- Contact -->
         <section class="contact" id="contact">
             <div class="container">
-                <h2>Tell Us What You’re Building. We’ll Talk Signage.</h2>
+                <h2>Tell Us What You’re Building.<br>We’ll Talk Signage.</h2>
                 <p class="contact__sub">New development, property rebrand or portfolio rollout—share the location, scope
-                    and target dates. We’ll help define the<br>signage work and plan the next steps.</p>
+                    and target dates.<br>We’ll help define the signage work and plan the next steps.</p>
                 <form id="callbackForm" novalidate>
                     <div class="field">
                         <input type="text" id="fieldName" name="name" placeholder=" " required>

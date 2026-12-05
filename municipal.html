@@ -15,13 +15,46 @@
     <!-- Header -->
     <header class="header" id="header">
         <div class="header__inner">
-            <a href="index.html" class="header__logo"><img src="assets/images/red_elephant_logo.png" alt="Red Elephant"></a>
-            <button class="header__toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+            <a href="index.html" class="header__logo"><img src="assets/images/red_elephant_logo.png"
+                    alt="Red Elephant"></a>
+            <button class="header__toggle" id="menuToggle" aria-label="Toggle menu"
+                aria-expanded="false"><span></span><span></span><span></span></button>
             <nav class="nav" id="nav">
-                <a href="#who-we-serve">Who we serve</a>
-                <a href="#what-we-do">What we do</a>
+                <div class="nav__dropdown">
+                    <a href="#what-we-do" class="nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">What we do</a>
+                    <div class="nav__dropdown-menu">
+                        <a href="multifamily.html">Multifamily</a>
+                        <a href="healthcare.html">Healthcare</a>
+                        <a href="municipal.html">Municipal</a>
+                        <a href="infrastructure.html">Infrastructure</a>
+                        <a href="education.html">Education</a>
+                        <a href="datacenters.html">Data Center &amp; IT</a>
+                    </div>
+                </div>
+                <div class="nav__dropdown">
+                    <a href="#who-we-serve" class="nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">Who we serve</a>
+                    <div class="nav__dropdown-menu">
+                        <a href="generalcontractors.html">General<br>Contractors</a>
+                        <a href="architecture.html">Architects &amp;<br>Designers</a>
+                        <a href="propertymanagers.html">Property<br>Managers</a>
+                        <a href="developersowners.html">Developers &amp;<br>Owners</a>
+                    </div>
+                </div>
+                <div class="nav__dropdown">
+                    <a href="index.html#what-we-offer" class="nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">What we offer</a>
+                    <div class="nav__dropdown-menu">
+                        <a href="index.html#what-we-offer">All Services</a>
+                    </div>
+                </div>
                 <a href="#our-work">Our work</a>
-                <a href="#about">About Us</a>
+                <div class="nav__dropdown">
+                    <a href="#about" class="nav__dropdown-trigger" aria-haspopup="true" aria-expanded="false">About</a>
+                    <div class="nav__dropdown-menu">
+                        <a href="#about">About Us</a>
+                        <a href="#">Our Credentials</a>
+                        <a href="#">Blog</a>
+                    </div>
+                </div>
                 <a href="#contact" class="btn btn--primary btn--sm">Contact us</a>
             </nav>
         </div>
@@ -31,8 +64,8 @@
         <!-- Hero -->
         <section class="hero hero--multifamily hero--municipal" id="who-we-serve">
             <div class="container hero__content">
-                <h1>Built to Serve the Community.<br>Signed So People Can Use It.</h1>
-                <p>We deliver signage for the places local communities depend on—from city<br>offices and fire stations to parks and public sports venues. Red Elephant<br>coordinates design, fabrication and installation around each facility’s<br>identity, access needs and project schedule.</p>
+                <h1>Built to Serve the Community.<br>Signed for People.</h1>
+                <p>We deliver signage for the places local communities<br>depend on, from city offices and fire stations to parks and<br>public sports venues. We coordinate design, fabrication<br>and installation around each facility's needs and schedule.</p>
                 <div class="hero__actions">
                     <a href="#contact" class="btn btn--primary">Discuss Your Municipal Signage <img src="assets/images/arrow_one.png" alt="" class="btn__arrow"></a>
                     <a href="#our-work" class="btn btn--outline">View Signage Projects <img src="assets/images/arrow_one.png" alt="" class="btn__arrow"></a>
@@ -64,9 +97,9 @@
         <!-- Services -->
         <section class="services" id="what-we-do">
             <div class="container">
-                <div class="split-head split-head--services">
+                <div class="split-head split-head--services split-head--services-right">
                     <span class="eyebrow eyebrow--red">OUR MUNICIPAL<br>SIGNAGE SERVICES</span>
-                    <h2>From the Service Counter to<br>the Sidelines, We Make Places Clear.</h2>
+                    <h2>From the Service<br>Counter to the Sidelines,<br>We Make Places Clear.</h2>
                 </div>
 
                 <div class="services__list">
@@ -121,49 +154,31 @@
             <div class="why__img"><img src="assets/images/municipal/why_red_elephant.png" alt="Municipal signage project"></div>
             <div class="why__content">
                 <span class="eyebrow">WHY RED ELEPHANT</span>
-                <h2 class="why__title--4">We Bring Separate<br>Facilities Under a<br>Shared Sign Standard.</h2>
+                <h2 class="why__title--2">We Bring Separate Facilities<br>Under a Shared Sign Standard.</h2>
                 <ul class="why__list">
                     <li>
                         <img src="assets/images/infrastructure/infrastructure_icons/approved.svg" alt="" class="why__icon why__icon--white">
-                        <div>
-                            <strong>One Civic Identity, Different Applications</strong>
-                            <p>We apply approved municipal standards while accounting for each facility’s purpose, layout and public access.</p>
-                        </div>
+                        <strong>One Civic Identity, Different Applications</strong>
                     </li>
                     <li>
                         <img src="assets/images/infrastructure/infrastructure_icons/paper.svg" alt="" class="why__icon why__icon--white">
-                        <div>
-                            <strong>Submission Requirements Addressed</strong>
-                            <p>We coordinate signage documentation and approvals with your procurement and project teams.</p>
-                        </div>
+                        <strong>Submission Requirements Addressed</strong>
                     </li>
                     <li>
                         <img src="assets/images/infrastructure/infrastructure_icons/search.svg" alt="" class="why__icon why__icon--white">
-                        <div>
-                            <strong>Accessibility Considered by Facility</strong>
-                            <p>We review applicable accessibility and code requirements for each building or public setting before fabrication.</p>
-                        </div>
+                        <strong>Accessibility Considered by Facility</strong>
                     </li>
                     <li>
                         <img src="assets/images/infrastructure/infrastructure_icons/bricks.svg" alt="" class="why__icon why__icon--white">
-                        <div>
-                            <strong>Materials Matched to Public Use</strong>
-                            <p>We select substrates, finishes and hardware for the sign location, outdoor exposure and expected wear.</p>
-                        </div>
+                        <strong>Materials Matched to Public Use</strong>
                     </li>
                     <li>
                         <img src="assets/images/infrastructure/infrastructure_icons/access-control.svg" alt="" class="why__icon why__icon--white">
-                        <div>
-                            <strong>Installation Coordinated With Site Teams</strong>
-                            <p>We agree access and sequencing around facility activity, including public service, recreation and operational areas.</p>
-                        </div>
+                        <strong>Installation Coordinated With Site Teams</strong>
                     </li>
                     <li>
                         <img src="assets/images/infrastructure/infrastructure_icons/check-circle.svg" alt="" class="why__icon why__icon--white">
-                        <div>
-                            <strong>A Documented Finish Across Locations</strong>
-                            <p>We maintain approved sign details across sites, resolve punch-list items and record final acceptance.</p>
-                        </div>
+                        <strong>A Documented Finish Across Locations</strong>
                     </li>
                 </ul>
             </div>
@@ -176,7 +191,7 @@
                     <span class="eyebrow eyebrow--red">FEATURED WORK</span>
                     <div>
                         <h2>See the Signs We Bring<br>From Drawing to Installation.</h2>
-                        <p>From high-rise residential towers to federal courthouses to hyperscale data centers — this is what we've built.</p>
+                        <p>From high-rise residential towers to federal courthouses to hyperscale data centers, this is what we've built.</p>
                     </div>
                 </div>
                 <div class="work__grid">
