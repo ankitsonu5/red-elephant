@@ -282,12 +282,12 @@ document.addEventListener('DOMContentLoaded', () => {
                 card.classList.toggle('is-active', idx === activeIdx);
             });
 
-            // Keep stacked cards 1..5 and left heading locked with the last card as the section exits upward
+            // Keep stacked cards 1..5 (and desktop left heading) locked with the last card as the section exits upward
             const lastCard = reviewCards[reviewCards.length - 1];
             const lastStickyTop = parseFloat(getComputedStyle(lastCard).top) || 0;
-            const pushUp = window.innerWidth > 1100 ? Math.min(0, lastCard.getBoundingClientRect().top - lastStickyTop) : 0;
+            const pushUp = Math.min(0, lastCard.getBoundingClientRect().top - lastStickyTop);
             const reviewLeft = document.querySelector('.review__left');
-            if (reviewLeft) reviewLeft.style.transform = pushUp < 0 ? `translateY(${pushUp.toFixed(1)}px)` : '';
+            if (reviewLeft) reviewLeft.style.transform = window.innerWidth > 1100 && pushUp < 0 ? `translateY(${pushUp.toFixed(1)}px)` : '';
             reviewCards.slice(0, -1).forEach(card => {
                 card.style.transform = pushUp < 0 ? `translateY(${pushUp.toFixed(1)}px)` : '';
             });
@@ -330,7 +330,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     cultureObserver.unobserve(cultureGallery);
                 }
             });
-        }, { threshold: 0.45, rootMargin: '0px 0px -80px 0px' });
+        }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
         cultureObserver.observe(cultureGallery);
     }
 });
