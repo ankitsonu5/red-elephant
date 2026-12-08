@@ -74,19 +74,17 @@ h2 { font-size: clamp(28px, 3vw, 44px); }
 .hero { min-height: 100vh; padding-top: var(--header-h); display: flex; align-items: flex-end; color: #fff;
     background: linear-gradient(90deg, rgba(16,22,40,.35) 0%, rgba(16,22,40,.12) 55%, rgba(0,0,0,0) 100%), url("../images/multifamily/hero.png") center/cover no-repeat; }
 .hero__content { padding-bottom: 90px; max-width: 1750px; }
-.hero h1 { font-size: 54px; max-width: 960px; margin-bottom: 24px; text-shadow: 0 2px 12px rgba(0,0,0,.35); }
-.hero p { font-size: 24px; font-weight: 500; max-width: 820px; margin-bottom: 36px; }
+.hero h1 { font-size: 54px; line-height: 125%; max-width: 960px; margin-bottom: 24px; text-shadow: 0 2px 12px rgba(0,0,0,.35); }
+.hero p { max-width: none; font-family: "Urbane", "Segoe UI Light", "Segoe UI", sans-serif; font-weight: 300; font-style: normal; font-size: 24px; text-box-trim: none; line-height: 125%; letter-spacing: 0; color: rgba(255,255,255,.92); margin-bottom: 32px; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: 20px; }
 .hero .hero__actions .btn { min-width: 271px; height: 55px; border-radius: 30px; gap: 5px; padding: 0 24px; justify-content: center; }
 .hero--multifamily { align-items: flex-end; }
 .hero--multifamily .hero__content { padding-top: 40px; padding-bottom: clamp(56px, 8vh, 96px); }
-.hero--multifamily h1 { max-width: none; font-family: var(--font-heading); font-weight: 600; font-style: normal; font-size: 54px; line-height: 1.15; letter-spacing: 0; margin-bottom: 18px; text-shadow: none; }
-.hero--multifamily p { max-width: none; font-family: "Urbane", "Segoe UI Light", "Segoe UI", sans-serif; font-weight: 300; font-style: normal; font-size: 24px; line-height: 1.4; letter-spacing: 0; margin-bottom: 30px; color: rgba(255,255,255,.94); }
+.hero--multifamily h1 { max-width: none; font-family: var(--font-heading); font-weight: 600; font-style: normal; font-size: 54px; line-height: 125%; letter-spacing: 0; margin-bottom: 18px; text-shadow: none; }
 .hero--multifamily .hero__actions { gap: 16px; }
 .hero--multifamily .btn { font-size: 16px; }
 .hero--architecture { background: linear-gradient(90deg, rgba(16,22,40,.45) 0%, rgba(16,22,40,.18) 55%, rgba(0,0,0,0) 100%), url("../images/architecture_designers/architectbanner.png") center/cover no-repeat; }
-.hero--architecture h1 { font-size: 54px; font-weight: 600; line-height: 1.18; margin-bottom: 18px; }
-.hero--architecture p { font-family: "Urbane", "Segoe UI Light", "Segoe UI", sans-serif; font-weight: 300; font-size: 24px; line-height: 1.4; color: rgba(255,255,255,.92); margin-bottom: 32px; }
+.hero--architecture h1 { font-size: 54px; font-weight: 600; line-height: 125%; margin-bottom: 18px; }
 .hero--datacenters { background: linear-gradient(90deg, rgba(16,22,40,.45) 0%, rgba(16,22,40,.18) 55%, rgba(0,0,0,0) 100%), url("../images/datacenters/datacenters_banner.png") center/cover no-repeat; }
 .hero--education { background: linear-gradient(90deg, rgba(16,22,40,.45) 0%, rgba(16,22,40,.18) 55%, rgba(0,0,0,0) 100%), url("../images/education/education_banner.png") center/cover no-repeat; }
 .hero--healthcare { background: linear-gradient(90deg, rgba(16,22,40,.45) 0%, rgba(16,22,40,.18) 55%, rgba(0,0,0,0) 100%), url("../images/healthcare/healthcare_banner.png") center/cover no-repeat; }
@@ -151,8 +149,9 @@ h2 { font-size: clamp(28px, 3vw, 44px); }
 .process__step:first-child .process__line { margin-top: -48px; }
 .process__step:last-child .process__line { margin-bottom: 0; }
 .process__content { max-width: 440px; margin-left: clamp(72px, 6vw, 114px); }
-.process__content h3 { font-family: var(--font-heading); font-weight: 500; font-size: clamp(22px, 1.9vw, 28px); line-height: 1.2; color: var(--dark); margin-bottom: 12px; transition: color .25s; }
-.process__step.active .process__content h3 { color: var(--primary); font-family: var(--font-heading); font-weight: 700; font-style: normal; font-size: 36px; text-box-trim: none; line-height: 100%; letter-spacing: 0; }
+.process__content h3 { font-family: var(--font-heading); font-weight: 500; font-size: clamp(22px, 1.9vw, 28px); line-height: 1.2; color: var(--dark); margin-bottom: 12px; transition: color .2s ease, text-shadow .18s ease; }
+.process__step.active .process__content h3 { color: var(--primary); font-family: var(--font-heading); font-weight: 600; font-style: normal; font-size: 36px; text-box-trim: none; line-height: 100%; letter-spacing: 0; text-shadow: 0.45px 0 0 rgba(228, 0, 50, .9), -0.45px 0 0 rgba(228, 0, 50, .9), 0 0.3px 0 rgba(228, 0, 50, .9), 0 -0.3px 0 rgba(228, 0, 50, .9); }
+.process__step.active:hover .process__content h3 { text-shadow: 0 0 0 rgba(228, 0, 50, 0), 0 0 0 rgba(228, 0, 50, 0), 0 0 0 rgba(228, 0, 50, 0), 0 0 0 rgba(228, 0, 50, 0); }
 .process__content p { font-family: var(--font-body); font-weight: 400; font-style: normal; font-size: 20px; text-box-trim: none; line-height: 100%; letter-spacing: 0; color: #3a3a3a; }
 .process__stage { position: sticky; top: calc(50vh - 110px); align-self: start; height: 220px; display: grid; place-items: center; pointer-events: none; }
 .process__dot { position: absolute; width: 26px; height: 26px; border-radius: 50%; background: var(--primary); opacity: 0; transform: scale(0); will-change: transform, opacity; }
@@ -217,6 +216,7 @@ h2 { font-size: clamp(28px, 3vw, 44px); }
 .why__list li > strong { margin-bottom: 0; }
 .why__list li > div p { font-size: 16px; font-weight: 400; line-height: 1.4; color: rgba(255,255,255,.9); }
 .why__list svg, .why__icon { width: 48px; height: 48px; flex: none; margin: 0; object-fit: contain; transition: transform .3s ease; }
+.why--multifamily .why__icon { width: 40px; height: 40px; }
 .why__icon--white { filter: brightness(0) invert(1); }
 .why__list.is-ready .why__icon { opacity: 0; transform: translateX(-22px) scale(.55) rotate(-14deg); transition: opacity .55s ease, transform .75s cubic-bezier(.34, 1.56, .64, 1); will-change: opacity, transform; }
 .why__list.is-visible .why__icon { opacity: 1; transform: translateX(0) scale(1) rotate(0deg); }
@@ -357,6 +357,7 @@ h2 { font-size: clamp(28px, 3vw, 44px); }
     .challenges__list li { gap: 18px; padding-left: 10px; }
     .why__list li { gap: 20px; padding: 18px 0 18px 12px; }
     .why__icon { width: 34px; height: 34px; }
+    .why--multifamily .why__icon { width: 30px; height: 30px; }
 }
 
 
@@ -380,8 +381,7 @@ h2 { font-size: clamp(28px, 3vw, 44px); }
 .hero__video { z-index: 1; opacity: 0; transition: opacity .6s ease; }
 .hero__video.is-ready { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .hero__video { display: none; } }
-.hero--home h1 { max-width: none; font-size: 54px; font-weight: 600; line-height: 1.2; text-shadow: none; }
-.hero--home p { max-width: none; font-family: "Urbane", "Segoe UI Light", "Segoe UI", sans-serif; font-weight: 300; font-style: normal; font-size: 24px; text-box-trim: none; line-height: 100%; letter-spacing: 0; color: rgba(255,255,255,.92); margin-bottom: 32px; }
+.hero--home h1 { max-width: none; font-size: 54px; font-weight: 600; line-height: 125%; text-shadow: none; }
 
 /* Trust */
 .trust { background: var(--primary); color: #fff; padding: 84px 0 72px; }
@@ -544,8 +544,8 @@ h2 { font-size: clamp(28px, 3vw, 44px); }
     .nav__dropdown-menu { min-width: 185px; padding: 20px; gap: 20px; }
     .nav .nav__dropdown-menu a { font-size: 15.5px; }
     .hero__content { padding-bottom: 64px; }
-    .hero h1, .hero--home h1, .hero--multifamily h1, .hero--architecture h1 { font-size: 46px; line-height: 1.16; margin-bottom: 16px; }
-    .hero p, .hero--home p, .hero--multifamily p, .hero--architecture p { font-size: 20px; line-height: 1.35; margin-bottom: 26px; }
+    .hero h1, .hero--home h1, .hero--multifamily h1, .hero--architecture h1 { font-size: 46px; line-height: 125%; margin-bottom: 16px; }
+    .hero p { font-size: 20px; line-height: 125%; margin-bottom: 26px; }
     .hero__actions { gap: 16px; }
     .hero .hero__actions .btn { min-width: 230px; height: 48px; font-size: 16px; }
 }
@@ -609,8 +609,8 @@ h2 { font-size: clamp(28px, 3vw, 44px); }
     .priorities__head { margin-bottom: 36px; }
     .priorities__head h2 { font-size: 32px; line-height: 1.2; letter-spacing: -0.4px; }
     .priorities__grid { grid-template-columns: 1fr; gap: 32px; }
-    .hero--multifamily h1 { font-size: 34px; line-height: 112%; }
-    .hero--home p, .hero--multifamily p { font-size: 16px; line-height: 135%; }
+    .hero--multifamily h1 { font-size: 34px; line-height: 125%; }
+    .hero p { font-size: 16px; line-height: 125%; }
     .trust__stats { flex-direction: column; align-items: flex-start; gap: 24px; }
     .trust__stats span { white-space: normal; }
     .serve { padding: 60px 0; }
