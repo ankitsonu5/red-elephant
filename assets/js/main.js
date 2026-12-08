@@ -22,16 +22,43 @@ document.addEventListener('DOMContentLoaded', () => {
         nav.querySelectorAll('.nav__dropdown.is-open').forEach(d => d.classList.remove('is-open'));
     }));
 
-    // Home hero background slideshow
-    const heroSlides = [...document.querySelectorAll('.hero--home .hero__slide')];
-    if (heroSlides.length > 1) {
-        let heroIdx = 0;
-        setInterval(() => {
-            if (document.hidden) return;
-            heroSlides[heroIdx].classList.remove('is-active');
-            heroIdx = (heroIdx + 1) % heroSlides.length;
-            heroSlides[heroIdx].classList.add('is-active');
-        }, 3500);
+    // Home hero background video with fallback image for slow networks / autoplay failure
+    const heroVideo = document.querySelector('.hero--home .hero__video');
+    if (heroVideo) {
+        const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const conn = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+        const slowNet = Boolean(conn && (conn.saveData || conn.effectiveType === 'slow-2g' || conn.effectiveType === '2g'));
+
+        const fallbackToImage = () => {
+            heroVideo.classList.remove('is-ready');
+            heroVideo.pause();
+            heroVideo.removeAttribute('src');
+            heroVideo.querySelectorAll('source').forEach(s => s.remove());
+            heroVideo.load();
+        };
+
+        if (reducedMotion || slowNet) {
+            fallbackToImage();
+        } else {
+            const showVideo = () => heroVideo.classList.add('is-ready');
+            heroVideo.addEventListener('playing', showVideo, { once: true });
+            heroVideo.addEventListener('error', fallbackToImage, { once: true });
+            const source = heroVideo.querySelector('source');
+            if (source) source.addEventListener('error', fallbackToImage, { once: true });
+
+            if (!heroVideo.paused && heroVideo.readyState >= 2) {
+                showVideo();
+            } else {
+                const playPromise = heroVideo.play();
+                if (playPromise && typeof playPromise.then === 'function') {
+                    playPromise.then(() => {
+                        if (!heroVideo.paused && heroVideo.readyState >= 2) showVideo();
+                    }).catch(() => {
+                        heroVideo.classList.remove('is-ready');
+                    });
+                }
+            }
+        }
     }
 
     // Testimonials slider

@@ -69,11 +69,12 @@
     <main>
         <!-- Hero -->
         <section class="hero hero--home">
-            <div class="hero__slides" aria-hidden="true">
-                <div class="hero__slide is-active" style="background-image: url('assets/images/home-hero.jpeg');"></div>
-                <div class="hero__slide" style="background-image: url('assets/images/multifamily/hero.png');"></div>
-                <div class="hero__slide"
-                    style="background-image: url('assets/images/architecture_designers/architectbanner.png');"></div>
+            <div class="hero__media" aria-hidden="true">
+                <img class="hero__fallback" src="assets/images/home-hero.jpeg" alt="" fetchpriority="high">
+                <video class="hero__video" autoplay muted loop playsinline preload="metadata"
+                    poster="assets/images/home-hero.jpeg">
+                    <source src="assets/videos/redelephantbannervideo.mp4" type="video/mp4">
+                </video>
             </div>
             <div class="container hero__content">
                 <h1>Custom Architectural Signage,<br>Built to Elevate Experiences.</h1>

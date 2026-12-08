@@ -371,13 +371,15 @@ h2 { font-size: clamp(28px, 3vw, 44px); }
 .btn--normal { text-transform: none; font-size: 16px; padding: 12px 28px; }
 .btn--block { width: 100%; justify-content: center; margin-top: 40px; }
 .btn--block .btn__arrow { width: 19px; }
-.hero--home { position: relative; overflow: hidden; background: #141923; }
+.hero--home { position: relative; overflow: hidden; background: #141923 url("../images/home-hero.jpeg") center/cover no-repeat; }
 .hero--home .hero__content { position: relative; z-index: 1; }
-.hero__slides { position: absolute; inset: 0; z-index: 0; }
-.hero__slides::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(16,22,40,.36) 0%, rgba(16,22,40,.14) 55%, rgba(0,0,0,0) 100%); pointer-events: none; }
-.hero__slide { position: absolute; inset: 0; background-position: center; background-size: cover; background-repeat: no-repeat; opacity: 0; transform: scale(1.03); transition: opacity 1s ease-in-out, transform 4.5s ease-out; will-change: opacity, transform; }
-.hero__slide.is-active { opacity: 1; transform: scale(1); }
-@media (prefers-reduced-motion: reduce) { .hero__slide { transition: opacity .4s ease; transform: none; } }
+.hero__media { position: absolute; inset: 0; z-index: 0; }
+.hero__media::after { content: ""; position: absolute; inset: 0; z-index: 2; background: linear-gradient(90deg, rgba(16,22,40,.36) 0%, rgba(16,22,40,.14) 55%, rgba(0,0,0,0) 100%); pointer-events: none; }
+.hero__fallback, .hero__video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+.hero__fallback { z-index: 0; }
+.hero__video { z-index: 1; opacity: 0; transition: opacity .6s ease; }
+.hero__video.is-ready { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .hero__video { display: none; } }
 .hero--home h1 { max-width: none; font-size: 54px; font-weight: 600; line-height: 1.2; text-shadow: none; }
 .hero--home p { max-width: none; font-family: "Urbane", "Segoe UI Light", "Segoe UI", sans-serif; font-weight: 300; font-style: normal; font-size: 24px; text-box-trim: none; line-height: 100%; letter-spacing: 0; color: rgba(255,255,255,.92); margin-bottom: 32px; }
 
