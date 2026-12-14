@@ -291,18 +291,19 @@ h2 { font-size: clamp(28px, 3vw, 44px); }
 
 /* Footer */
 .footer { background: var(--dark); color: #fff; padding-top: 80px; }
-.footer__grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 40px; padding-bottom: 60px; }
+.footer__grid { display: grid; grid-template-columns: minmax(220px, 1.2fr) minmax(150px, 0.85fr) minmax(150px, 0.85fr) minmax(370px, 1.35fr); gap: clamp(24px, 2.5vw, 40px); padding-bottom: 60px; }
 .footer__logo { width: 242px; }
-.footer li { margin-bottom: 8px; font-size: 16px; }
+.footer li { margin-bottom: 10px; font-family: var(--font-body); font-weight: 300; font-style: normal; font-size: 20px; text-box-trim: none; line-height: 122%; letter-spacing: 0; }
 .footer a:hover { color: var(--primary); }
 .footer__social li { margin-bottom: 12px; }
 .footer__social a { display: inline-flex; align-items: center; gap: 12px; transition: color .2s; }
 .footer__social img { width: 18px; height: 18px; object-fit: contain; flex: none; transition: transform .2s; }
 .footer__social a:hover img { transform: scale(1.12); }
-.footer__map iframe { display: block; width: 100%; max-width: 320px; height: 180px; border: 0; margin-bottom: 8px; filter: grayscale(1) invert(.9) contrast(1.1); }
-.footer__map p { font-size: 14px; }
+.footer__map iframe { display: block; width: 100%; max-width: 375px; height: 180px; border: 0; margin-bottom: 12px; filter: grayscale(1) invert(.9) contrast(1.1); }
+.footer__map p { font-family: var(--font-body); font-weight: 300; font-style: normal; font-size: 16px; text-box-trim: none; line-height: 140%; letter-spacing: 0; white-space: nowrap; }
 .footer__bar { border-top: 1px solid var(--primary); padding: 22px 0 40px; }
 .footer__bar-inner { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 15px; }
+.footer__bar-inner a { margin-right: clamp(48px, 4.5vw, 76px); }
 .footer__bar em { font-style: normal; color: var(--primary); }
 
 /* Responsive */
@@ -335,6 +336,7 @@ h2 { font-size: clamp(28px, 3vw, 44px); }
     .why__content { padding: 56px 24px; }
     .why__list { max-width: none; }
     .footer__grid { grid-template-columns: 1fr 1fr; }
+    .footer__map p { white-space: normal; }
 }
 @media (max-width: 860px) {
     :root { --header-h: 64px; }
@@ -354,6 +356,7 @@ h2 { font-size: clamp(28px, 3vw, 44px); }
     .contact form { grid-template-columns: 1fr; }
     .testimonials { margin: 0 12px; }
     .footer__grid { grid-template-columns: 1fr; }
+    .footer li, .footer__map p { font-size: 16px; white-space: normal; }
     .challenges__list li { gap: 18px; padding-left: 10px; }
     .why__list li { gap: 20px; padding: 18px 0 18px 12px; }
     .why__icon { width: 34px; height: 34px; }
