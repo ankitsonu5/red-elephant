@@ -22,12 +22,16 @@ document.addEventListener('DOMContentLoaded', () => {
         nav.querySelectorAll('.nav__dropdown.is-open').forEach(d => d.classList.remove('is-open'));
     }));
 
-    // Home hero background video with fallback image for slow networks / autoplay failure
+    // Home hero background video (responsive desktop/mobile source) with fallback image
     const heroVideo = document.querySelector('.hero--home .hero__video');
     if (heroVideo) {
         const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         const conn = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
         const slowNet = Boolean(conn && (conn.saveData || conn.effectiveType === 'slow-2g' || conn.effectiveType === '2g'));
+        const mobileQuery = window.matchMedia('(max-width: 768px)');
+        const desktopSrc = heroVideo.dataset.srcDesktop;
+        const mobileSrc = heroVideo.dataset.srcMobile;
+        let currentSrc = '';
 
         const fallbackToImage = () => {
             heroVideo.classList.remove('is-ready');
@@ -37,26 +41,35 @@ document.addEventListener('DOMContentLoaded', () => {
             heroVideo.load();
         };
 
+        const loadHeroVideo = () => {
+            const targetSrc = (mobileQuery.matches && mobileSrc) ? mobileSrc : desktopSrc;
+            if (!targetSrc || targetSrc === currentSrc) return;
+            currentSrc = targetSrc;
+            heroVideo.classList.remove('is-ready');
+            heroVideo.src = targetSrc;
+            heroVideo.load();
+            const playPromise = heroVideo.play();
+            if (playPromise && typeof playPromise.then === 'function') {
+                playPromise.then(() => {
+                    if (!heroVideo.paused && heroVideo.readyState >= 2) {
+                        heroVideo.classList.add('is-ready');
+                    }
+                }).catch(() => {
+                    heroVideo.classList.remove('is-ready');
+                });
+            }
+        };
+
         if (reducedMotion || slowNet) {
             fallbackToImage();
         } else {
-            const showVideo = () => heroVideo.classList.add('is-ready');
-            heroVideo.addEventListener('playing', showVideo, { once: true });
-            heroVideo.addEventListener('error', fallbackToImage, { once: true });
-            const source = heroVideo.querySelector('source');
-            if (source) source.addEventListener('error', fallbackToImage, { once: true });
-
-            if (!heroVideo.paused && heroVideo.readyState >= 2) {
-                showVideo();
-            } else {
-                const playPromise = heroVideo.play();
-                if (playPromise && typeof playPromise.then === 'function') {
-                    playPromise.then(() => {
-                        if (!heroVideo.paused && heroVideo.readyState >= 2) showVideo();
-                    }).catch(() => {
-                        heroVideo.classList.remove('is-ready');
-                    });
-                }
+            heroVideo.addEventListener('playing', () => heroVideo.classList.add('is-ready'));
+            heroVideo.addEventListener('error', fallbackToImage);
+            loadHeroVideo();
+            if (mobileQuery.addEventListener) {
+                mobileQuery.addEventListener('change', loadHeroVideo);
+            } else if (mobileQuery.addListener) {
+                mobileQuery.addListener(loadHeroVideo);
             }
         }
     }
