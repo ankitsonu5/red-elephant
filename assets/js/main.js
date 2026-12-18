@@ -92,7 +92,10 @@ document.addEventListener('DOMContentLoaded', () => {
             current = (i + slides.length) % slides.length;
             const n = slides.length;
             const step = slides[0].offsetWidth + 40;
-            track.style.height = Math.max(...slides.map(s => s.scrollHeight)) + 'px';
+            slides.forEach(s => { s.style.height = 'auto'; });
+            const maxHeight = Math.max(...slides.map(s => s.offsetHeight));
+            slides.forEach(s => { s.style.height = maxHeight + 'px'; });
+            track.style.height = maxHeight + 'px';
             slides.forEach((el, idx) => {
                 // relative position wrapped so active is centre, others sit left/right
                 let d = ((idx - current) % n + n) % n;
@@ -105,6 +108,9 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         function restart() { clearInterval(timer); timer = setInterval(() => go(current + 1), 5000); }
         window.addEventListener('resize', () => go(current));
+        if (document.fonts && document.fonts.ready) {
+            document.fonts.ready.then(() => go(current));
+        }
         go(0); restart();
     }
 

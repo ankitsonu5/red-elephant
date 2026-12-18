@@ -251,16 +251,16 @@ h2 { font-size: clamp(28px, 3vw, 44px); }
 /* Testimonials */
 .testimonials { padding: 30px 0 60px; border-top: 2px solid #d9d9d9; border-bottom: 2px solid #d9d9d9; margin: 0 30px; overflow: hidden; }
 .testimonials h2 { text-align: center; font-size: clamp(26px, 2.4vw, 40px); margin: 30px 0 40px; }
-.slider { overflow: hidden; }
-.slider__track { position: relative; height: 280px; }
-.slide { position: absolute; top: 0; left: 50%; width: min(520px, 86vw); margin-left: calc(min(520px, 86vw) / -2); padding: 36px 34px 28px; border-radius: var(--radius); background: #f1f1f1; color: #888; filter: blur(3px); opacity: .7; transition: transform .5s ease, opacity .5s, filter .5s, background .5s; }
+.slider { overflow: hidden; padding-bottom: 24px; }
+.slider__track { position: relative; min-height: 295px; height: 295px; }
+.slide { position: absolute; top: 0; left: 50%; width: min(520px, 86vw); margin-left: calc(min(520px, 86vw) / -2); min-height: 295px; display: flex; flex-direction: column; padding: 30px 32px 26px; border-radius: var(--radius); background: #f1f1f1; color: #888; filter: blur(3px); opacity: .7; transition: transform .5s ease, opacity .5s, filter .5s, background .5s; }
 .slide.active { background: var(--primary); color: #fff; filter: none; opacity: 1; box-shadow: 0 10px 30px rgba(0,0,0,.2); }
-.slide p { font-size: 22px; font-weight: 300; line-height: 1.3; margin-bottom: 26px; }
+.slide p { font-size: clamp(15px, 1.1vw, 17px); font-weight: 300; line-height: 1.48; margin-bottom: auto; padding-bottom: 20px; }
 .slide strong { font-weight: 700; }
 .slide:not(.active) strong { color: var(--primary); }
-.slide__name { display: block; font-weight: 500; font-size: 17px; }
-.slide small { font-size: 11px; }
-.dots { display: flex; justify-content: center; gap: 6px; margin-top: 36px; }
+.slide__name { display: block; font-weight: 500; font-size: 16px; line-height: 1.3; }
+.slide small { display: block; font-size: 12.5px; line-height: 1.35; opacity: .9; }
+.dots { display: flex; justify-content: center; gap: 6px; margin-top: 14px; }
 .dots button { width: 10px; height: 10px; border-radius: 50%; border: 0; background: #ddd; cursor: pointer; padding: 0; }
 .dots button.active { background: #777; }
 
